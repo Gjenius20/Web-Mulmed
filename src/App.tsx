@@ -3,6 +3,8 @@ import { useCameraExplorer } from './hooks/useCameraExplorer';
 import { ComparisonSection } from './sections/ComparisonSection';
 import { ExploreSection } from './sections/ExploreSection';
 import { ExposureSection } from './sections/ExposureSection';
+import { GallerySection } from './sections/GallerySection';
+import { MobileGuideSection } from './sections/MobileGuideSection';
 import { QuizSection } from './sections/QuizSection';
 import { SnellenSection } from './sections/SnellenSection';
 
@@ -10,6 +12,8 @@ const NAV_ITEMS: { id: SectionId; label: string }[] = [
   { id: 'eksplorasi', label: 'Eksplorasi 3D' },
   { id: 'perbandingan', label: 'Tipe Kamera' },
   { id: 'eksposur', label: 'Segitiga Eksposur' },
+  { id: 'fotografi-hp', label: 'Fotografi HP' },
+  { id: 'galeri', label: 'Galeri Karya' },
   { id: 'ice-breaking', label: 'Ice Breaking' },
   { id: 'kuis', label: 'Kuis' }
 ];
@@ -81,6 +85,12 @@ export function App() {
         )}
 
         {activeSection === 'eksposur' && <ExposureSection />}
+
+        {activeSection === 'fotografi-hp' && (
+          <MobileGuideSection onOpenExposure={() => navigateTo('eksposur')} />
+        )}
+
+        {activeSection === 'galeri' && <GallerySection />}
 
         {activeSection === 'ice-breaking' && <SnellenSection />}
 

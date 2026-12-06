@@ -1,8 +1,23 @@
 import { useCallback, useEffect, useState } from 'react';
 
-export type SectionId = 'eksplorasi' | 'perbandingan' | 'eksposur' | 'ice-breaking' | 'kuis';
+export type SectionId =
+  | 'eksplorasi'
+  | 'perbandingan'
+  | 'eksposur'
+  | 'fotografi-hp'
+  | 'galeri'
+  | 'ice-breaking'
+  | 'kuis';
 
-const VALID_SECTIONS: SectionId[] = ['eksplorasi', 'perbandingan', 'eksposur', 'ice-breaking', 'kuis'];
+const VALID_SECTIONS: SectionId[] = [
+  'eksplorasi',
+  'perbandingan',
+  'eksposur',
+  'fotografi-hp',
+  'galeri',
+  'ice-breaking',
+  'kuis'
+];
 
 function getSectionFromHash(): SectionId {
   const hash = window.location.hash.replace('#', '') as SectionId;
