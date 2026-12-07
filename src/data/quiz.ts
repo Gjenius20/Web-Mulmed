@@ -11,105 +11,131 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
   {
     id: 'q1',
     topic: 'Tombol Kamera',
-    question: 'Apa fungsi menekan tombol Shutter setengah jalan sebelum menekan penuh?',
+    question: 'Apa fungsi menekan tombol Shutter setengah jalan sebelum memotret?',
     options: [
-      'Menghapus foto terakhir di kartu memori',
-      'Mengunci fokus otomatis (autofocus) sebelum mengambil gambar',
-      'Mengubah mode dari Manual ke Auto',
-      'Menyalakan lampu flash internal secara paksa'
+      'Menghapus foto terakhir',
+      'Mengunci fokus agar objek tidak blur',
+      'Mematikan kamera',
+      'Membuka menu pengaturan'
     ],
     correctIndex: 1,
-    explanation: 'Menekan tombol Shutter setengah jalan memberi waktu kamera untuk mengunci fokus dan mengukur cahaya sebelum gambar diambil.'
+    explanation: 'Menekan tombol Shutter setengah jalan memberi waktu kamera untuk mengunci fokus pada subjek sebelum gambar diambil.'
   },
   {
     id: 'q2',
     topic: 'Tombol Kamera',
-    question: 'Bagian logam di atas punuk kamera yang digunakan untuk memasang flash atau mikrofon eksternal disebut apa?',
+    question: 'Dudukan di bagian atas kamera untuk memasang lampu kilat (flash) eksternal disebut apa?',
     options: [
       'Mode Dial',
-      'Lens Release',
       'Hot Shoe',
-      'Viewfinder'
+      'Cincin Zoom',
+      'Tombol Pelepas Lensa'
     ],
-    correctIndex: 2,
-    explanation: 'Hot Shoe adalah dudukan aksesori di bagian atas kamera untuk memasang lampu kilat eksternal, trigger nirkabel, atau mikrofon.'
+    correctIndex: 1,
+    explanation: 'Hot Shoe adalah dudukan logam di atas bodi kamera untuk memasang flash eksternal atau mikrofon.'
   },
   {
     id: 'q3',
-    topic: 'Tipe Kamera',
-    question: 'Apa perbedaan utama jendela bidik (viewfinder) pada DSLR dibanding Mirrorless?',
+    topic: 'Sejarah Kamera',
+    question: 'Siapa tokoh yang berhasil membuat foto permanen pertama di dunia pada tahun 1826?',
     options: [
-      'DSLR memakai viewfinder optik dengan cermin dan pentaprisma, sedangkan Mirrorless memakai EVF elektronik langsung dari sensor',
-      'DSLR tidak memiliki viewfinder, sedangkan Mirrorless selalu memakai viewfinder optik',
-      'DSLR hanya menampilkan foto hitam-putih di viewfinder',
-      'Keduanya sama-sama tidak bisa melihat komposisi sebelum memotret'
+      'Joseph Nicephore Niepce',
+      'George Eastman',
+      'Oskar Barnack',
+      'Steven Sasson'
     ],
     correctIndex: 0,
-    explanation: 'DSLR memantulkan cahaya lewat cermin dan pentaprisma ke viewfinder optik, sedangkan Mirrorless menampilkan pratinjau digital dari sensor melalui Electronic Viewfinder (EVF).'
+    explanation: 'Joseph Nicephore Niepce merekam foto permanen pertama pada tahun 1826 menggunakan kamera kotak kayu.'
   },
   {
     id: 'q4',
     topic: 'Tipe Kamera',
-    question: 'Manakah ciri khas utama kamera Compact / Pocket?',
+    question: 'Tipe kamera mana yang paling ringan, muat di saku, dan lensanya tidak bisa diganti?',
     options: [
-      'Bobotnya selalu di atas 900 gram',
-      'Lensa permanen (tidak bisa diganti) dan bodi sangat ringkas untuk masuk saku',
-      'Wajib memakai flash eksternal di hot shoe',
-      'Selalu memiliki cermin pentaprisma di dalamnya'
+      'DSLR',
+      'Mirrorless',
+      'Compact / Pocket',
+      'Medium Format'
     ],
-    correctIndex: 1,
-    explanation: 'Kamera Compact / Pocket dirancang praktis dengan lensa terintegrasi (retractable) yang tidak bisa dilepas-pasang.'
+    correctIndex: 2,
+    explanation: 'Kamera Compact / Pocket dirancang praktis dengan lensa permanen (retractable) dan ukuran paling ringkas.'
   },
   {
     id: 'q5',
-    topic: 'Segitiga Eksposur',
-    question: 'Jika Anda ingin memotret potret dengan latar belakang blur lembut (bokeh), pengaturan Aperture manakah yang paling tepat?',
+    topic: 'Tipe Kamera',
+    question: 'Apa keunggulan utama jendela bidik elektronik (EVF) pada kamera Mirrorless bagi pemula?',
     options: [
-      'f/16',
-      'f/11',
-      'f/1.8',
-      'f/22'
+      'Baterai menjadi jauh lebih berat',
+      'Langsung menampilkan terang-gelap hasil foto sebelum tombol ditekan',
+      'Lensa tidak perlu difokuskan lagi',
+      'Hanya bisa memotret di siang hari'
     ],
-    correctIndex: 2,
-    explanation: 'Angka f-stop kecil seperti f/1.8 berarti bukaan diafragma lebar, sehingga ruang tajam menjadi sempit dan latar belakang tampak blur (bokeh).'
+    correctIndex: 1,
+    explanation: 'EVF menampilkan pratinjau langsung dari sensor, sehingga kita bisa melihat apakah foto sudah cukup terang atau terlalu gelap sebelum memotret.'
   },
   {
     id: 'q6',
     topic: 'Segitiga Eksposur',
-    question: 'Untuk membekukan gerakan objek yang melintas cepat tanpa blur gerak (motion blur), apa yang harus Anda pilih?',
+    question: 'Pengaturan mana yang paling menentukan efek latar belakang blur (bokeh) pada foto potret?',
     options: [
-      'Shutter Speed lambat seperti 1/15s',
-      'Shutter Speed cepat seperti 1/1000s',
-      'Menurunkan ISO ke 100 sambil memakai 1/8s',
-      'Menutup Aperture ke f/16 saja'
+      'Aperture (f-stop)',
+      'Grid 3x3',
+      'Hot Shoe',
+      'Diopter Adjustment'
     ],
-    correctIndex: 1,
-    explanation: 'Shutter Speed tinggi (misalnya 1/1000s) membuka rana sangat singkat sehingga gerakan cepat tampak diam membeku.'
+    correctIndex: 0,
+    explanation: 'Aperture dengan bukaan lebar (angka kecil seperti f/1.8) menghasilkan ruang tajam sempit sehingga latar belakang tampak blur lembut.'
   },
   {
     id: 'q7',
-    topic: 'Rumus Eksposur',
-    question: 'Berdasarkan Hukum Timbal Balik (Reciprocity Law), jika Anda membuka Aperture sebesar +1 stop dan ingin kecerahan foto tetap sama, apa yang harus dilakukan?',
+    topic: 'Segitiga Eksposur',
+    question: 'Untuk membekukan percikan air yang bergerak cepat agar tampak tajam, kita perlu memilih apa?',
     options: [
-      'Menaikkan ISO sebesar +1 stop juga',
-      'Mempercepat Shutter Speed atau menurunkan ISO sebesar -1 stop',
-      'Tidak perlu mengubah apa pun',
-      'Mematikan autofocus di lensa'
+      'Shutter Speed lambat (misalnya 1/15s)',
+      'Shutter Speed cepat (misalnya 1/1000s)',
+      'Mematikan autofocus',
+      'Mengaktifkan flash internal saja'
     ],
     correctIndex: 1,
-    explanation: 'Agar Delta Stop = 0 (kecerahan setara), tambahan cahaya +1 stop dari satu parameter harus diimbangi dengan pengurangan -1 stop pada parameter lainnya.'
+    explanation: 'Shutter Speed cepat membuka rana sangat singkat sehingga gerakan cepat seperti percikan air tertangkap diam membeku.'
   },
   {
     id: 'q8',
-    topic: 'Fakta & Viewfinder',
-    question: 'Dari mana asal ukuran sensor Full-Frame (36 x 24 mm) pada kamera digital modern?',
+    topic: 'Segitiga Eksposur',
+    question: 'Apa efek samping yang muncul jika kita menaikkan ISO terlalu tinggi di tempat gelap?',
     options: [
-      'Dari ukuran layar LCD belakang kamera pertama',
-      'Diwariskan dari ukuran satu bingkai film 35mm pada kamera analog',
-      'Ditetapkan secara acak oleh pembuat lensa zoom',
-      'Diambil dari ukuran kartu memori SD'
+      'Foto menjadi lebih berat filenya saja',
+      'Muncul bintik-bintik kasar (noise) pada gambar',
+      'Lensa otomatis melakukan zoom',
+      'Warna foto berubah menjadi hitam-putih'
     ],
     correctIndex: 1,
-    explanation: 'Sensor Full-Frame mempertahankan dimensi 36 x 24 mm yang sama dengan satu bingkai film 35mm pada kamera analog.'
+    explanation: 'ISO tinggi memang membantu menerangkan foto di kondisi minim cahaya, tetapi juga memunculkan bintik noise.'
+  },
+  {
+    id: 'q9',
+    topic: 'Fotografi HP',
+    question: 'Saat memotret objek yang agak jauh dengan HP, apa cara terbaik agar hasil foto tetap tajam dan tidak pecah?',
+    options: [
+      'Melangkah mendekati objek dibanding memakai pinch zoom digital',
+      'Menggunakan zoom digital sampai maksimal',
+      'Menyalakan flash HP dari jarak jauh',
+      'Memotret tanpa mengunci fokus'
+    ],
+    correctIndex: 0,
+    explanation: 'Zoom digital hanya memotong piksel sehingga gambar pecah. Mendekat secara fisik menjaga detail foto tetap tajam.'
+  },
+  {
+    id: 'q10',
+    topic: 'Galeri Karya',
+    question: 'Teknik memotret pesepeda dengan menggerakkan kamera mengikuti arah lajunya agar subjek tajam dan latar blur bergerak disebut apa?',
+    options: [
+      'Siluet',
+      'Golden Hour',
+      'Panning',
+      'Bokeh'
+    ],
+    correctIndex: 2,
+    explanation: 'Panning adalah teknik mengikuti gerakan subjek dengan kamera saat memotret sehingga subjek tetap tajam sementara latar belakang tampak bergerak.'
   }
 ];

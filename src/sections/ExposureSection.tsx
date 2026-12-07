@@ -194,20 +194,38 @@ export function ExposureSection() {
           </figure>
 
           <div className="theory-content">
-            <h3>Memahami Cara Kerja dan Rumus Segitiga Eksposur</h3>
+            <h3>Cara Mudah Membaca Segitiga Eksposur</h3>
             <p>
-              Setiap pergeseran <strong>1 stop</strong> pada salah satu sisi segitiga akan menggandakan (+1 stop) atau mengurangi setengah (-1 stop) jumlah cahaya yang masuk ke sensor. Berdasarkan <strong>Hukum Timbal Balik (Reciprocity Law)</strong>, jika Anda menaikkan satu parameter sebesar +1 stop, Anda harus menurunkan parameter lain sebesar -1 stop agar kecerahan foto tetap seimbang.
+              Setiap geser <strong>1 langkah (1 stop)</strong> pada salah satu sisi membuat foto jadi <strong>2x lebih terang</strong> atau <strong>setengah lebih gelap</strong>.
             </p>
 
-            <div className="formula-box" aria-label="Rumus nilai eksposur">
-              <div><code>EV = log2(N^2 / t)</code> <span>(N = f-stop Aperture, t = Shutter dalam detik)</span></div>
-              <div><code>EV_total = EV_100 + log2(ISO / 100)</code></div>
-              <div><code>Delta Stop = Delta Aperture + Delta Shutter + Delta ISO = 0</code></div>
+            <ul className="theory-list">
+              <li>
+                <strong>Aperture (kiri):</strong> Angka kecil (<code>f/1.4</code>) = lebih terang dan latar blur. Angka besar (<code>f/16</code>) = lebih gelap dan semua tajam.
+              </li>
+              <li>
+                <strong>Shutter (kanan):</strong> Lebih lambat (<code>1/8s</code>) = lebih terang dan gerak blur. Lebih cepat (<code>1/1000s</code>) = lebih gelap dan gerak membeku.
+              </li>
+              <li>
+                <strong>ISO (bawah):</strong> Angka kecil (<code>100</code>) = gambar bersih halus. Angka besar (<code>12800</code>) = lebih terang, tetapi muncul bintik noise.
+              </li>
+            </ul>
+
+            <div className="formula-box" aria-label="Aturan keseimbangan eksposur">
+              <div><code>Aturan Seimbang: Naik +1 langkah = Turun -1 langkah</code></div>
             </div>
 
             <p className="theory-example">
-              <strong>Contoh pada diagram:</strong> Titik merah (<code>f/2.8</code>, <code>1/15s</code>, <code>ISO 1600</code>) dan titik kuning (<code>f/2</code>, <code>1/60s</code>, <code>ISO 3200</code>) memiliki kecerahan yang sama. Dari merah ke kuning: Aperture dibuka +1 stop, Shutter dipercepat -2 stop, dan ISO dinaikkan +1 stop (total perubahan = 0 stop), namun hasilnya berbeda pada tingkat bokeh dan bintik noise.
+              <strong>Contoh titik pada diagram:</strong> Titik merah (<code>f/2.8</code>, <code>1/15s</code>, <code>ISO 1600</code>) dan titik kuning (<code>f/2</code>, <code>1/60s</code>, <code>ISO 3200</code>) menghasilkan kecerahan yang sama (<code>+1 Aperture, -2 Shutter, +1 ISO = 0</code>), hanya berbeda pada blur dan noise.
             </p>
+
+            <details className="formula-details">
+              <summary>Lihat rumus matematis (Exposure Value)</summary>
+              <div className="formula-box">
+                <div><code>EV = log2(N^2 / t)</code> <span>(N = f-stop Aperture, t = Shutter dalam detik)</span></div>
+                <div><code>EV_total = EV_100 + log2(ISO / 100)</code></div>
+              </div>
+            </details>
           </div>
         </div>
       </div>

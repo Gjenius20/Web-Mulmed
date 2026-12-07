@@ -176,9 +176,20 @@ export function ExploreSection({
             <ol className="history-list">
               {CAMERA_HISTORY.map((item) => (
                 <li key={item.year} className="history-item">
-                  <span className="history-year">{item.year}</span>
-                  <div>
+                  <div className="history-thumb">
+                    <img
+                      src={item.image}
+                      width={160}
+                      height={120}
+                      loading="lazy"
+                      alt={item.alt}
+                    />
+                  </div>
+                  <div className="history-body">
+                    <span className="history-year">{item.year}</span>
                     <h3>{item.title}</h3>
+                    <p className="history-figure-name">{item.figure}</p>
+                    <p className="history-figure-bio">{item.figureBio}</p>
                     <p>{item.detail}</p>
                   </div>
                 </li>

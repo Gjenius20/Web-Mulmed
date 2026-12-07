@@ -258,26 +258,46 @@ export const CAMERA_HISTORY = [
   {
     year: '1826',
     title: 'Foto Permanen Pertama',
+    figure: 'Joseph Nicephore Niepce',
+    figureBio: 'Penemu asal Prancis yang merintis proses heliografi untuk merekam cahaya secara permanen.',
+    image: '/images/history/1826-niepce.png',
+    alt: 'Potret Joseph Nicephore Niepce bersama kamera kotak kayu dan foto permanen pertama',
     detail: 'Joseph Nicephore Niepce merekam gambar permanen pertama (View from the Window at Le Gras) dengan waktu bukaan sekitar 8 jam.'
   },
   {
     year: '1888',
     title: 'Era Roll Film Kodak',
+    figure: 'George Eastman',
+    figureBio: 'Pendiri Eastman Kodak yang menyederhanakan kamera kotak dengan roll film siap pakai.',
+    image: '/images/history/1888-eastman.png',
+    alt: 'Potret George Eastman bersama kamera kotak Kodak dan gulungan roll film',
     detail: 'George Eastman memperkenalkan kamera Kodak dengan roll film sehingga fotografi mulai bisa dipakai masyarakat umum, bukan hanya studio.'
   },
   {
     year: '1925',
     title: 'Standar Format 35mm',
+    figure: 'Oskar Barnack',
+    figureBio: 'Insinyur optik Jerman perancang Leica I yang memanfaatkan film bioskop 35mm untuk kamera saku.',
+    image: '/images/history/1925-barnack.png',
+    alt: 'Potret Oskar Barnack bersama kamera Leica I dan film 35mm',
     detail: 'Leica I memopulerkan penggunaan film 35mm untuk kamera foto saku yang kelak menjadi dasar ukuran sensor Full-Frame modern.'
   },
   {
     year: '1975',
     title: 'Prototipe Kamera Digital Pertama',
+    figure: 'Steven Sasson',
+    figureBio: 'Insinyur elektro di Kodak yang membangun kamera digital pertama tanpa film menggunakan sensor CCD.',
+    image: '/images/history/1975-sasson.png',
+    alt: 'Potret Steven Sasson bersama prototipe kamera digital pertama dan pita kaset',
     detail: 'Steven Sasson di Kodak merakit kamera digital pertama berbobot 3,6 kg yang menyimpan foto hitam-putih 0,01 megapiksel ke pita kaset.'
   },
   {
     year: '2008',
     title: 'Lahirnya Era Mirrorless Modern',
+    figure: 'Tim Pengembang Panasonic Lumix G1',
+    figureBio: 'Tim insinyur sistem Micro Four Thirds yang menggantikan cermin optik DSLR dengan Electronic Viewfinder.',
+    image: '/images/history/2008-lumix-g1.png',
+    alt: 'Tim pengembang bersama kamera mirrorless Panasonic Lumix G1',
     detail: 'Panasonic Lumix G1 hadir tanpa cermin pantul DSLR, membuka jalan bagi bodi kamera ringkas dengan Electronic Viewfinder.'
   }
 ] as const;
